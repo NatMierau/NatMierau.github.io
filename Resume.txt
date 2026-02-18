@@ -1,0 +1,36 @@
+Nat Mierau
+(289) 455 8136
+nat@mierau.us
+Grimsby, ON
+Education
+Advanced Diploma in Software Development
+Mohawk College, Sept.2024 - Present
+-
+High School Diploma
+West Niagara Secondary, June 2024
+Experience
+UNIX Server Administration	2021 – Present
+	- Federated Social Media
+	- Multiplayer Game Servers
+	- Web Servers
+	- NAS Servers
+	- DNS & network gateway servers
+Staff, Xtreme Collectables
+Xtreme Collectables.	Dec. 2023 – Present
+	- Retail/POS/Customer Service
+	- inventory / Computer Systems
+	- Management
+Skills
+	- Backend programming (Java, PHP, Python, Bash, C#)
+	- Frontend programming (Javascript, Typescript, HTML, CSS)
+	- Frontend Frameworks (Bootstrap)
+	- SQL databases (positional databases)
+	- MySQL and Microsoft SQL Express DBMS (Database Management Systems)
+	- UNIX server administration (Mainly Debian servers)
+	- Remote access to web services & port forwarding / Tunneling
+	- SSH / SFTP / SSH tunnels / Other networking tools
+	- Web hosting experience
+	- Linux/Windows/Android/ Desktop Environments and Virtual Machines
+	- Tech support for end users (android/IOS/chromeOS/Windows/Linux)
+	- IOT & integrated-systems networking
+	- Git version control system (VCS) and github/codeberg

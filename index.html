@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+		<li><a href="#education">Education</a></li>
+		<li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Nat Mierau is a software development student in Canada. They are passionate about
+	free (libre) open-source software, digital rights and privacy.</p>
+    </section>
+    <section id="education">
+	<h2>Education</h2>
+	<p>2nd Year at Mohawk College software development program</p>
+    </section>
+
+    <section id="skills">
+	<ul class=floatinglist>
+	    <li>Backend programming (Java, PHP, Python, Bash, C#)</li>
+	    <li>Frontend programming (Javascript, Typescript, HTML, CSS)</li>
+	    <li>Frontend Frameworks (Bootstrap)</li>
+	    <li>SQL databases (positional databases)</li>
+	    <li>MySQL and Microsoft SQL Express DBMS (Database Management Systems)</li>
+	    <li>UNIX server administration (Mainly Debian servers)</li>
+	    <li>Remote access to web services & port forwarding / Tunneling</li>
+	    <li>SSH / SFTP / SSH tunnels / Other networking tools</li>
+	    <li>Web hosting experience</li>
+	    <li>Linux/Windows/Android/ Desktop Environments and Virtual Machines</li>
+	    <li>Tech support for end users (android/IOS/chromeOS/Windows/Linux)</li>
+	    <li>IOT & integrated-systems networking</li>
+	    <li>Git version control system (VCS) and github/codeberg</li>
+	</ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Project 1 - Debian-based gameserver using systemd services:</h3>
+            <p>Setup and maintain game servers using executable JAR files run in systemd services on debian servers</p>
+        </div>
+        <div class="project">
+            <h3>Project 2 - Federated social media server using SSH tunneling:</h3>
+            <p>Ran a federated GoToSocial instance on a Raspberry Pi, exposed to the internet by using SSH tunneling with a VPS
+		to punch through firewall without opening ports. Secured with fail2ban.</p>
+        </div>
+	<div class="project">
+	    <h3>Project 3 - NAS:</h3>
+	    <p>Setup and maintain Network-Attached-Storage server using a small SBC and a set of mirrored HDD drives. Accessible
+		from the internet through port forwarding, only SSH accessible, using ed25519 encryption keys and fail2ban for
+		security hardening. Drives mirrored using rsync. NAS is sent automated backups from laptop using rsync via SSH</p>
+	</div>
+    </section>
+
+    <section id="resume">
+	<h3>Download my resume</h3>
+	<a href=resume.txt download>Resume</a>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <ul class=floatinglist>
+	    <li>Phone: 000-000-0000</li>
+	    <li>Email: email@example.com</li>
+	</ul>
+    </section>
+</body>
+</html>
